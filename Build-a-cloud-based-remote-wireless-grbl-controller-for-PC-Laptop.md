@@ -21,7 +21,8 @@ For more pricing details ,pls check https://docs.emqx.com/en/cloud/latest/price/
 
 - Upon accepting the terms, the deployment will begin. The deployment's progress can be tracked on the Projects page.
    Once the status updates to Running, your deployment is successfully established and is now operational.
-   After the deployment is created, it will appear on the EMQX Platform console home page. Click the Serverless deployment card to enter the deployment overview page.
+   After the deployment is created, it will appear on the EMQX Platform console home page. 
+   Click the Serverless deployment card to enter the deployment overview page.
    On the overview page, you can check the real-time status and connection information for your deployment.
 
 
@@ -36,7 +37,7 @@ For more pricing details ,pls check https://docs.emqx.com/en/cloud/latest/price/
   2: Username:CNCDEVICE   password:20250701 <br>
 For more details about adding devices on EMQX Cloud, please check:https://docs.emqx.com/en/cloud/latest/deployments/default_auth.html
   
-# Edit demo code and Upload firmware for ESP32 development board (For PC side) 
+## Edit demo code and Upload firmware for ESP32 development board (For PC side) 
 
 - Download Wireless_GrblBridge_Host project to local
 - Open the Wireless_GrblBridge_Host.ino , which you can find in the project/folder "Wireless_GrblBridge_Host" 
@@ -55,7 +56,7 @@ For more details about adding devices on EMQX Cloud, please check:https://docs.e
 
 
 
-# Edit demo code and Upload firmware for Genmitsu USB WiFi Module (For CNC Device side) 
+## Edit demo code and Upload firmware for Genmitsu USB WiFi Module (For CNC Device side) 
 
 
 - Download Wireless_GrblBridge_Device project to local
@@ -76,7 +77,7 @@ For more details about adding devices on EMQX Cloud, please check:https://docs.e
 <img width="820" alt="517b4d020bb1ad24302c7af581c4401" src="https://github.com/user-attachments/assets/296e1235-30cd-4c0f-a3b8-9ae3d862963f" />
 
 
-# Connect ESP32 Dev board/Genmitsu USB WiFi Module to PC/CNC Device 
+## Connect ESP32 Dev board/Genmitsu USB WiFi Module to PC/CNC Device 
 
 <img width="301" alt="7d48fb7dd7283aa93bc19ce6d2c33e4" src="https://github.com/user-attachments/assets/7f2ae942-c6ac-4c0f-baec-32ffd4745e70" />
 
@@ -87,5 +88,5 @@ For more details about adding devices on EMQX Cloud, please check:https://docs.e
 <img width="671" alt="832c555fc9b87344062a0402b29d19c" src="https://github.com/user-attachments/assets/e2a2af3f-f0c4-4edd-bf85-23fa7751c6b8" />
 
 
-# Turn on Candle/gSender and select the COM port that ESP32 Dev board is using 
+## Turn on Candle/gSender and select the COM port that ESP32 Dev board is using 
 - Now you can open Candle or gSender to control your CNC wireless and remotely 
