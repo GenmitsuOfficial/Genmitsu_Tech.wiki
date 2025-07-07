@@ -1,5 +1,5 @@
 
-## Prepare: 
+## Prepare 
 - One ESP32 Development board for PC side
 - One Genmitsu USB wifi module for CNC side
 - CNC Device:Genmitsu 3018,3020,4040,3030,4030,6050
