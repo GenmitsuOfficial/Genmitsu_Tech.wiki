@@ -1,5 +1,4 @@
 
-# Fixing CNC CH340 Serial Connection Failed on WIN11
 
 ### Genmistu CNC 3018,4030,6050 USB port connection issue
 
